@@ -1,0 +1,8 @@
+# Install PyTorch for your CUDA version first: https://pytorch.org/get-started/locally/
+# These versions target the documented TRL 0.22.1 API.
+transformers==4.57.3
+trl==0.22.1
+peft==0.17.1
+accelerate==1.10.1
+datasets==4.2.0
+pytest>=8,<10

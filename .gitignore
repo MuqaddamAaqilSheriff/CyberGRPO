@@ -1,0 +1,14 @@
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.DS_Store
+outputs/
+checkpoints/
+*.safetensors
+*.bin
+*.pt
+*.zip
+.env
+.env.*
